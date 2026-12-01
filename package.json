@@ -14,7 +14,7 @@
   "devDependencies": {
     "@rollup/plugin-virtual": "^3.0.3",
     "chai": "^6.3.0",
-    "rollup": "^4.66.0"
+    "rollup": "^4.68.9"
   },
   "scripts": {
     "build": "rollup -c rollup.conf.js",
